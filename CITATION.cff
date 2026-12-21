@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper listed under preferred-citation."
+title: "Code and data for: Emulation of optically interconnected quantum data center topologies for cost-fidelity benchmarking"
+type: software
+authors:
+  - family-names: "Elyasi"
+    given-names: "Seyed Navid"
+    email: "elyasi@chalmers.se"
+    orcid: "https://orcid.org/0009-0008-2562-9039"
+    affiliation: "Chalmers University of Technology"
+  - family-names: "Ahmadian"
+    given-names: "Seyed Morteza"
+  - family-names: "Lin"
+    given-names: "Rui"
+  - family-names: "Monti"
+    given-names: "Paolo"
+repository-code: "https://github.com/nelyasi/QDC-OFC"
+url: "https://nelyasi.github.io/"
+keywords:
+  - "quantum data centers"
+  - "distributed quantum computing"
+  - "network topology"
+  - "IBM Quantum"
+preferred-citation:
+  type: conference-paper
+  title: "Emulation of Optically Interconnected Quantum Data Center Topologies for Cost–Fidelity Benchmarking"
+  authors:
+    - family-names: "Elyasi"
+      given-names: "Seyed Navid"
+      email: "elyasi@chalmers.se"
+      orcid: "https://orcid.org/0009-0008-2562-9039"
+      affiliation: "Chalmers University of Technology"
+    - family-names: "Ahmadian"
+      given-names: "Seyed Morteza"
+    - family-names: "Lin"
+      given-names: "Rui"
+    - family-names: "Monti"
+      given-names: "Paolo"
+  conference:
+    name: "Optical Fiber Communication Conference (OFC)"
+  year: 2026
+  doi: "10.1364/OFC.2026.Tu3K.4"
